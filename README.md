@@ -1,8 +1,8 @@
 ## Hi, I'm Umar
 
-I'm a builder, founder, and Agentic Engineer with 15+ years in enterprise software delivery — now focused on shipping production apps, B2B AI products, and practical agentic workflows from architecture through daily operations.
+I'm an Agentic Engineer and builder with 15+ years in enterprise software delivery — now focused on shipping production apps, B2B AI products, and practical agentic workflows from architecture through daily operations.
 
-Most of my work happens in private production repos (consumer apps, B2B software, and automated internal systems), and I open-source standalone libraries and developer tools here whenever a pattern proves useful beyond a single product.
+I open-source standalone libraries and developer tools here whenever a pattern proves useful across multiple products.
 
 ### What I Build
 
@@ -18,4 +18,4 @@ Most of my work happens in private production repos (consumer apps, B2B software
 ### Elsewhere
 
 - Writing field notes and system breakdowns at **[umarraja.com](https://www.umarraja.com)**
-- Sharing what I'm building on **[@umarraja](https://x.com/umarraja)**
+- Find me on X [@umarraja](https://x.com/umarraja)**
