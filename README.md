@@ -1,23 +1,21 @@
 ## Hi, I'm Umar
 
-I build and operate production software with AI agents — and open-source the verification and reliability tooling I wish existed along the way.
+I'm a builder, founder, and Agentic Engineer with 15+ years in enterprise software delivery — now focused on shipping production apps, B2B AI products, and practical agentic workflows from architecture through daily operations.
 
-Most of my work starts from a real operational bottleneck: an LLM draft that pulls an outdated fact, an agent that acts without checking live state, or a pipeline that looks great on demo inputs and breaks on real ones. I focus on the less glamorous layer that makes AI systems actually hold up in production — deterministic checks, evals, and human-in-the-loop guardrails.
+Most of my work happens in private production repos (consumer apps, B2B software, and automated internal systems), and I open-source standalone libraries and developer tools here whenever a pattern proves useful beyond a single product.
 
-### Lately, I've been working on
+### What I Build
 
-- **[`rag-audit`](https://github.com/umardotio/rag-audit)** — Open-source Python library & CLI that audits LLM and RAG outputs claim by claim against source spans and canonical verified facts, catching stale documents, contradictions, and unapproved commitments.
-- **Multi-agent operational workflows** — Two-agent draft-and-verify loops where a second model independently pulls live numbers and red-teams recommendations before anything reaches a decision.
-- **Grounded document & B2B AI pipelines** — Multi-stage extraction, hybrid retrieval, verified-facts currency, and held-out evaluation harnesses across messy real-world documents.
-- **Evaluation & reliability harnesses** — Offline deterministic checks, held-out model comparisons, and CI gates so swapping models is a data-driven decision instead of guesswork.
-- **Production consumer apps & internal systems** — End-to-end shipping, telemetry, release pipelines, and daily operations.
+- **B2B AI & Document Workflows** — End-to-end retrieval, structured extraction, verification gates, and evaluation pipelines built for messy real-world documents.
+- **Agentic & Multi-Model Systems** — Automated operational workflows, draft-and-verify loops, and human-in-the-loop tooling across OpenAI, Anthropic, and Gemini.
+- **Consumer & Mobile Apps** — End-to-end product delivery from design and implementation through App Store release pipelines and telemetry.
+- **Open-Source Developer Tools** — Clean, lightweight Python tools built to run locally with minimal dependencies.
 
-Everything I publish here is built to be cloned, run locally (including offline with zero API keys), pulled apart, and adapted across OpenAI, Anthropic, and Gemini.
+### Featured Open Source
 
-### A bit about me
+- **[`rag-audit`](https://github.com/umardotio/rag-audit)** — Lightweight Python library & CLI for auditing LLM and RAG outputs claim-by-claim against retrieved sources and canonical verified facts.
 
-- **15+ years in enterprise software delivery** — taking complex systems from architecture and verification through release and production operations.
-- Now an **Agentic Engineer & solo founder**, building production apps, B2B AI systems, and open-source reliability tooling.
-- I write practical field notes and system breakdowns at **[umarraja.com](https://www.umarraja.com)** and share what I'm building on **[@umarraja](https://x.com/umarraja)**.
+### Elsewhere
 
-If you're working on applied AI, agent workflows, or LLM reliability — feel free to reach out or open an issue on [`rag-audit`](https://github.com/umardotio/rag-audit).
+- Writing field notes and system breakdowns at **[umarraja.com](https://www.umarraja.com)**
+- Sharing what I'm building on **[@umarraja](https://x.com/umarraja)**
